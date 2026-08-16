@@ -1,0 +1,16 @@
+{
+  "name": "fwdcheck-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TCP forward reachability checker with RTT sampling",
+  "author": "Anton Engstrom",
+  "license": "MIT",
+  "bin": {
+    "fwdcheck": "./src/cli.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  }
+}
